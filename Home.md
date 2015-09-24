@@ -2,9 +2,9 @@
 A low cost personal security surveillance system which costs only a cheap web cam and a standard computer or laptop.
 
 ##Prerequisites
-- Python 2.7
+- Python 2.7.x
 - numpy, scipy & imutils python libraries
-- OpenCV
+- OpenCV (v 3.0.0 recommended)
 - x264 encoder (optional)
 - Git (if you don't already have it)
 - Any usb web cam
@@ -44,7 +44,6 @@ Clone the files using the below command <br>
 Just use command `python spy_windows.py` to run it with defaults. See next section for available options. <br>
 <br>
 Initially, it will ask for the background situation of the surveillance location. This is typically the scene where there is no or less movement so that the tool can capture only when there is action in the scene. Press `a` to accept the initial background frame. <br>
-![](https://www.dropbox.com/s/f4uzdkyjegfl8r1/background_select.PNG)
 
 The tool automatically grabs a new still frame every 3 minutes by default which can be overridden (See next section). This helps with environment changes like a car stopping in the scene for hours or shadow changes due to sun movement.
 
